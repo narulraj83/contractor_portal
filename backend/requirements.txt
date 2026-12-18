@@ -1,0 +1,27 @@
+# Web / API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+email-validator>=2.1
+# Database
+SQLAlchemy>=2.0.30,<2.1
+alembic>=1.13
+# Settings / validation
+pydantic>=2.7,<3
+pydantic-settings>=2.3
+# Security
+PyJWT>=2.8
+argon2-cffi>=23.1
+cryptography>=42
+# Scheduling
+APScheduler>=3.10,<4
+# Excel / PDF / data
+pandas>=2.2
+openpyxl>=3.1
+reportlab>=4.1
+pypdf>=4.2
+python-dateutil>=2.9
+tzdata>=2024.1
+# Testing
+pytest>=8.2
+httpx>=0.27

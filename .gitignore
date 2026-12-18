@@ -1,0 +1,26 @@
+# Secrets and local configuration
+backend/.env
+frontend/.env
+frontend/.env.local
+*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data: database, uploaded files, email outbox, import sessions
+backend/data/
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
